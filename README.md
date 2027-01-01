@@ -52,3 +52,13 @@ Want the real thing instead of a README? Book a live demo and we will walk throu
 ---
 
 Built by **StarIT Firm** — [staritfirm.com](https://staritfirm.com)
+
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL%20%2B%20pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis%20%2F%20Celery-DC382D?style=flat-square&logo=redis&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![RAG](https://img.shields.io/badge/AI-Self--hosted%20RAG-blueviolet?style=flat-square)
+
+## More from StarIT Firm
+
+- [Ummah Help](https://github.com/staritfirm/ummah-help-showcase) · [Live ↗](https://ummahhelp.com) — charitable fundraising platform
+- [StarChart Platform](https://github.com/staritfirm/starchart-platform-showcase) — real-time market charting
+- [Qatar Logistics ERP](https://github.com/staritfirm/qatar-logistics-erp-showcase) — logistics & workforce ERP
+- [StarIT Firm Website](https://github.com/staritfirm/staritfirm-website-showcase) — official agency website
